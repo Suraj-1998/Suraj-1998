@@ -1,28 +1,47 @@
 # Hi, I'm Suraj 👋
 
-Master’s in Information Technology (Data Science Major)  
-Queensland University of Technology – Brisbane, Australia  
+**Data analyst — Brisbane, Australia**
+Master of Information Technology (Data Science), Queensland University of Technology
 
-I am a data-focused problem solver with interests in data analytics, machine learning, and business intelligence. I enjoy working with structured and unstructured data to uncover patterns, build dashboards, and support data-driven decision-making.
+I work on the part of analytics that changes a decision: cleaning the data properly,
+checking what it actually supports, and putting the finding somewhere a person can act on it.
 
-Previously, I worked as an ML Data Associate at Amazon, contributing to the training and refinement of Rufus and Alexa AI systems. Through KPI development, workflow optimization, and quality assurance initiatives, I helped improve data accuracy by 14% over one year while strengthening trust and safety processes.
+Before my Master's I spent three years at Amazon as a Machine Learning Data Associate,
+working on the Rufus and Alexa AI systems across five international markets. I analysed AI
+response patterns, built KPI and performance reporting in Power BI and Excel for the
+leadership team, and led a Lean Kaizen initiative to reduce manual effort across
+business-critical workflows.
 
-## Technical Interests
-- Data Analytics & KPI Design  
-- SQL & Relational Databases  
-- Dashboard Development (Tableau)  
-- Python for Data Cleaning & Analysis  
-- Machine Learning Fundamentals  
-- Process Optimization & Performance Metrics  
+---
 
-## Portfolio Projects
-- Gender-Based Crime Analytics Dashboard (Tableau) – In Progress  
-- Business Sales Data Analysis – Coming Soon  
-- Data Pipeline & ETL Simulation – Coming Soon  
-- Predictive Modeling Project – Coming Soon  
+## Projects
 
-## Tools & Technologies
-Python | SQL | Tableau | Pandas | Matplotlib | SQLite | C++ | C#
+**[Brisbane 2032 Youth Engagement Strategies](https://github.com/Suraj-1998/Brisbane-2032-Youth-Engagement-Strategies)**
+Where should a sporting body concentrate effort to grow youth participation before the
+2032 Games? Analysis of AusPlay participation data across 142 sports alongside ~400 media
+articles collected via the Guardian API. Found participation far more concentrated than
+expected — roughly 84% of estimated youth participation inside the top 20 sports — which
+changed the recommendation from spreading investment evenly to focusing it.
+`Python` `pandas` `scikit-learn` `KMeans` `TF-IDF` `NMF` `Plotly`
 
-## Connect With Me
-LinkedIn: (https://www.linkedin.com/in/suraj-thirumalaimuthu-b1a306114/)
+---
+
+## What I work with
+
+**Query and analysis** — SQL, Python (pandas, NumPy, scikit-learn), R, Advanced Excel
+**Reporting** — Power BI, Tableau, Plotly, matplotlib, seaborn
+**Modelling** — Classification, clustering, feature engineering, model evaluation, topic modelling
+**Also** — MySQL, functional testing and defect reporting, Agile, Lean and Kaizen
+
+---
+
+## Currently
+
+Refreshing SQL and working through time-series forecasting, which keeps appearing in the
+roles I'm interested in.
+
+---
+
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/suraj-thirumalaimuthu-b1a306114/)
