@@ -8,7 +8,7 @@ checking what it actually supports, and putting the finding somewhere a person c
 
 Before my Master's I spent three years at Amazon as a Machine Learning Data Associate,
 working on the Rufus and Alexa AI systems across five international markets. I analysed AI
-response patterns, built KPI and performance reporting in Power BI and Excel for the
+response patterns, built KPI and performance reporting in Power BI, Amazon QuickSight and Excel for the
 leadership team, and led a Lean Kaizen initiative to reduce manual effort across
 business-critical workflows.
 
@@ -28,8 +28,8 @@ changed the recommendation from spreading investment evenly to focusing it.
 
 ## What I work with
 
-**Query and analysis** — SQL, Python (pandas, NumPy, scikit-learn), R, Advanced Excel
-**Reporting** — Power BI, Tableau, Plotly, matplotlib, seaborn
+**Query and analysis** — Python (pandas, NumPy, scikit-learn), SQL, Advanced Excel, R
+**Reporting** — Power BI, Amazon QuickSight, Tableau, Plotly, matplotlib, seaborn
 **Modelling** — Classification, clustering, feature engineering, model evaluation, topic modelling
 **Also** — MySQL, functional testing and defect reporting, Agile, Lean and Kaizen
 
